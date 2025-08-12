@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@1,300..900&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.main-font{
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+/* Start Navbar Section */
+.navbar  .navbar-toggler-icon{
+   background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(58,173,230, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+.navbar .navbar-brand{
+  font-weight: bold;
+}
+.navbar .sign-in-button{
+  background: #0dcaf0;
+}
+.navbar .sign-in-button:hover{
+  color: #fff;
+}
+/* End Navbar Section */
+
+
+/* Start Head Section */
+.head .head-content{
+  height: 80vh;
+  padding-top: 150px;
+  background-image:  linear-gradient(#22222298,#77777775), url('../image/header-bg.png');
+  color: #fff;
+  background-size: 50% 100%;
+  background-position: center;
+  border-radius: 30px;
+}
+.head .head-content p{
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+.head .head-content a.btn{
+  background: #0dcaf0;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+.head .head-content a.btn:hover{
+  color: #fff;
+}
+/* End Head Section */
+
+
+/* Start Our-Courses And Posts Section */
+.our-courses a.card , .posts a.card{
+  width: 18rem;
+  border: none;
+  margin: 20px auto;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  border-radius: 20px;
+}
+.our-courses .card .card-img-top , .posts .card .card-img-top{
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+/* End Our-Courses  And Posts Section */
+
+
+/* End Footer Section */
+.footer{
+  color: #61788a;
+}
+.footer .social a , .footer .social p{
+  color: #61788a;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+}
+/* End Footer Section */
